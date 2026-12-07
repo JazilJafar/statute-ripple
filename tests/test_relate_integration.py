@@ -14,8 +14,8 @@ from app.queries import impact
 class RelateIntegrationTests(unittest.TestCase):
     def test_persistent_store_nodes_relationships_and_types(self):
         with relate.connect(str(ROOT/'store'/'statute.rl'), read_only=True) as conn:
-            self.assertEqual(conn.execute('MATCH (n) RETURN count(n) AS n').single()['n'], 15)
-            self.assertEqual(conn.execute('MATCH ()-[r]->() RETURN count(r) AS n').single()['n'], 13)
+            self.assertEqual(conn.execute('MATCH (n) RETURN count(n) AS n').single()['n'], 29)
+            self.assertEqual(conn.execute('MATCH ()-[r]->() RETURN count(r) AS n').single()['n'], 14)
             types = {row['type'] for row in conn.execute('MATCH ()-[r]->() RETURN DISTINCT type(r) AS type').fetchall()}
             self.assertTrue({'REFERS_TO','DEFINES','USES'}.issubset(types))
 
