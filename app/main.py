@@ -1,4 +1,4 @@
-import json, html, sys, datetime
+import json, html, sys, datetime, os
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.parse import urlparse, parse_qs
@@ -82,4 +82,5 @@ if __name__=='__main__':
     active=data().get('backend')
     print(f'Statute Ripple running at http://127.0.0.1:8000 (backend={active})')
     if active != 'relate': print('WARNING: Relate is unavailable; using the JSON fallback. Results are not Relate query results.')
-    HTTPServer(('127.0.0.1',8000),Handler).serve_forever()
+    port = int(os.environ.get('PORT', '8000'))
+    HTTPServer(('0.0.0.0', port),Handler).serve_forever()
