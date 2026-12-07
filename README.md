@@ -72,7 +72,7 @@ The graph result is loaded from Relate when `backend=relate`. A textual change w
 
 ## Data sources
 
-`data/sample_sections.jsonl` is fictional Sample Road Act content. `data/real_act_sections.jsonl` contains 27 curated official excerpts kept in separate jurisdiction datasets. `data/source_catalog.jsonl` contains additional catalogue-only links that are not imported into the graph until their text is reviewed:
+`data/sample_sections.jsonl` is fictional Sample Road Act content. `data/real_act_sections.jsonl` contains 22 curated official excerpts kept in separate jurisdiction datasets. `data/source_catalog.jsonl` contains additional catalogue-only links that are not imported into the graph until their text is reviewed:
 
 - [Road Traffic Regulation Act 1984, section 14](https://www.legislation.gov.uk/ukpga/1984/27/section/14)
 - [Road Traffic Regulation Act 1984, section 16](https://www.legislation.gov.uk/ukpga/1984/27/section/16)
