@@ -1,0 +1,175 @@
+[
+  {
+    "section": {
+      "dataset": "fictional-demo",
+      "act_id": "SRA",
+      "act_title": "Sample Road Act 2026",
+      "jurisdiction": "Demo jurisdiction",
+      "source_url": "https://example.invalid/sample-road-act",
+      "retrieved_at": "2026-12-07",
+      "num": "2",
+      "title": "Permit requirement",
+      "text": "A person must obtain a permit from the road authority before carrying out works on a protected route.",
+      "version": "official"
+    },
+    "diff": [
+      "- A person must obtain a permit from the road authority before carrying out works on a protected route.",
+      "+ Changed permit wording."
+    ],
+    "results": [
+      {
+        "section": "3",
+        "title": "Emergency works",
+        "category": "Directly connected",
+        "distance": 1,
+        "path": [
+          "2",
+          "3"
+        ],
+        "evidence": "Section 2 does not apply to emergency works, but the road authority must be notified as soon as practicable.",
+        "relationship": "REFERS_TO",
+        "method": "rule-based",
+        "status": "needs review"
+      },
+      {
+        "section": "4",
+        "title": "Inspection powers",
+        "category": "Directly connected",
+        "distance": 1,
+        "path": [
+          "2",
+          "4"
+        ],
+        "evidence": "The road authority may inspect a protected route and may require the permit holder to produce the permit referred to in section 2.",
+        "relationship": "REFERS_TO",
+        "method": "rule-based",
+        "status": "needs review"
+      },
+      {
+        "section": "5",
+        "title": "Appeals",
+        "category": "Directly connected",
+        "distance": 1,
+        "path": [
+          "2",
+          "5"
+        ],
+        "evidence": "A person affected by a decision under section 2 may appeal to the review officer within 14 days.",
+        "relationship": "REFERS_TO",
+        "method": "rule-based",
+        "status": "needs review"
+      }
+    ],
+    "id": "20261207T133818Z",
+    "created_at": "2026-12-07T13:38:18.740430+00:00"
+  },
+  {
+    "section": {
+      "dataset": "fictional-demo",
+      "act_id": "SRA",
+      "act_title": "Sample Road Act 2026",
+      "jurisdiction": "Demo jurisdiction",
+      "source_url": "https://example.invalid/sample-road-act",
+      "retrieved_at": "2026-12-07",
+      "num": "3",
+      "title": "Emergency works",
+      "text": "Section 2 does not apply to emergency works, but the road authority must be notified as soon as practicable.",
+      "version": "official"
+    },
+    "diff": [
+      "- Section 2 does not apply to emergency works, but the road authority must be notified as soon as practicable.",
+      "+ Emergency works require prompt notice."
+    ],
+    "results": [
+      {
+        "section": "4",
+        "title": "Inspection powers",
+        "category": "Directly connected",
+        "distance": 1,
+        "path": [
+          "3",
+          "4"
+        ],
+        "evidence": "An inspection under section 3 may be requested during emergency works.",
+        "relationship": "REFERS_TO",
+        "method": "rule-based",
+        "status": "needs review"
+      },
+      {
+        "section": "5",
+        "title": "Appeals",
+        "category": "Indirectly connected",
+        "distance": 2,
+        "path": [
+          "3",
+          "4",
+          "5"
+        ],
+        "evidence": "A person affected by an inspection under section 4 may also appeal.",
+        "relationship": "REFERS_TO",
+        "method": "rule-based",
+        "status": "needs review"
+      }
+    ],
+    "direct_results": [
+      {
+        "section": "4",
+        "title": "Inspection powers",
+        "category": "Directly connected",
+        "distance": 1,
+        "path": [
+          "3",
+          "4"
+        ],
+        "evidence": "An inspection under section 3 may be requested during emergency works.",
+        "relationship": "REFERS_TO",
+        "method": "rule-based",
+        "status": "needs review"
+      }
+    ],
+    "indirect_results": [
+      {
+        "section": "5",
+        "title": "Appeals",
+        "category": "Indirectly connected",
+        "distance": 2,
+        "path": [
+          "3",
+          "4",
+          "5"
+        ],
+        "evidence": "A person affected by an inspection under section 4 may also appeal.",
+        "relationship": "REFERS_TO",
+        "method": "rule-based",
+        "status": "needs review"
+      }
+    ],
+    "shared_definition_results": [],
+    "id": "20261207T162213Z",
+    "created_at": "2026-12-07T16:22:13.989066+00:00"
+  },
+  {
+    "section": {
+      "dataset": "real-uk",
+      "act_id": "RTRA1984",
+      "act_title": "Road Traffic Regulation Act 1984",
+      "jurisdiction": "United Kingdom",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1984/27/section/16",
+      "retrieved_at": "2026-12-07",
+      "num": "16",
+      "title": "Supplementary provisions as to orders and notices under s. 14",
+      "text": "A person who contravenes, or who uses or permits the use of a vehicle in contravention of, a restriction or prohibition imposed under section 14 of this Act shall be guilty of an offence.",
+      "version": "official-excerpt"
+    },
+    "proposed_text": "A person who contravenes, or who uses or permits the use of a vehicle in contravention of, a restriction or prohibition imposed under section 14 of this Act shall be guilty of an offence.",
+    "diff": [
+      "  A person who contravenes, or who uses or permits the use of a vehicle in contravention of, a restriction or prohibition imposed under section 14 of this Act shall be guilty of an offence."
+    ],
+    "results": [],
+    "direct_results": [],
+    "indirect_results": [],
+    "shared_definition_results": [],
+    "id": "20261207T170417Z",
+    "created_at": "2026-12-07T17:04:17.475814+00:00"
+  }
+]

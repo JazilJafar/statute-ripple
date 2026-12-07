@@ -1,0 +1,7 @@
+source,target,text,dataset,source_url,verified
+3,2,Section 2 does not apply to emergency works.,fictional-demo,https://example.invalid/sample-road-act,true
+4,2,the permit referred to in section 2.,fictional-demo,https://example.invalid/sample-road-act,true
+4,3,An inspection under section 3 may be requested during emergency works.,fictional-demo,https://example.invalid/sample-road-act,true
+5,2,decision under section 2,fictional-demo,https://example.invalid/sample-road-act,true
+5,4,A person affected by an inspection under section 4 may also appeal.,fictional-demo,https://example.invalid/sample-road-act,true
+16,14,imposed under section 14 of this Act,real-uk,https://www.legislation.gov.uk/ukpga/1984/27/section/16,true
