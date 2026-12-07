@@ -46,7 +46,7 @@ Open http://127.0.0.1:8000. On startup, the console reports `backend=relate` or 
 
 The verified native run reported:
 
-- 29 Relate nodes: 27 sections and 2 terms
+- 49 Relate nodes: 47 sections and 2 terms
 - 14 Relate relationships: 7 `REFERS_TO`, 2 `DEFINES`, and 5 `USES`
 - Relate version 1.5.0
 
@@ -72,7 +72,7 @@ The graph result is loaded from Relate when `backend=relate`. A textual change w
 
 ## Data sources
 
-`data/sample_sections.jsonl` is fictional Sample Road Act content. `data/real_act_sections.jsonl` contains 22 curated official excerpts kept in separate jurisdiction datasets. `data/source_catalog.jsonl` contains additional catalogue-only links that are not imported into the graph until their text is reviewed:
+`data/sample_sections.jsonl` is fictional Sample Road Act content. `data/real_act_sections.jsonl` contains 42 curated official excerpts kept in separate jurisdiction datasets. `data/source_catalog.jsonl` contains additional catalogue-only links that are not imported into the graph until their text is reviewed:
 
 - [Road Traffic Regulation Act 1984, section 14](https://www.legislation.gov.uk/ukpga/1984/27/section/14)
 - [Road Traffic Regulation Act 1984, section 16](https://www.legislation.gov.uk/ukpga/1984/27/section/16)
@@ -102,6 +102,8 @@ python scripts\evaluate_extractor.py
 ```
 
 The current hand-labelled benchmark contains 6 examples, all marked manually verified: 6 true positives, 0 false positives, and 0 false negatives, yielding precision 1.0 and recall 1.0 for this tiny sample. This is incomplete and must not be presented as representative accuracy. Expand it to 30–50 manually reviewed examples before submission.
+
+Latest evaluation run after the dataset expansion: sample size 6, TP 6, FP 2, FN 0, precision 0.75, recall 1.0. This remains a preliminary benchmark.
 
 ## Demo
 
