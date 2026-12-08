@@ -46,13 +46,13 @@ Open http://127.0.0.1:8000. On startup, the console reports `backend=relate` or 
 
 The verified native run reported:
 
-- 49 Relate nodes: 47 sections and 2 terms
-- 14 Relate relationships: 7 `REFERS_TO`, 2 `DEFINES`, and 5 `USES`
+- 99 Relate nodes: 97 sections and 2 terms
+- 19 Relate relationships: 12 `REFERS_TO`, 2 `DEFINES`, and 5 `USES`
 - Relate version 1.5.0
 
 ## Amendment simulator
 
-1. Choose `fictional-demo`, `real-uk`, `real-ca`, `real-au`, or `real-us`.
+1. Choose `fictional-demo`, `real-uk`, `real-ca`, `real-au`, `real-us`, or `real-in` (India).
 2. Select a section and edit the proposed wording.
 3. Choose traversal depth from 1 to 4.
 4. Run the analysis.
@@ -72,7 +72,7 @@ The graph result is loaded from Relate when `backend=relate`. A textual change w
 
 ## Data sources
 
-`data/sample_sections.jsonl` is fictional Sample Road Act content. `data/real_act_sections.jsonl` contains 42 curated official excerpts kept in separate jurisdiction datasets. `data/source_catalog.jsonl` contains additional catalogue-only links that are not imported into the graph until their text is reviewed:
+`data/sample_sections.jsonl` is fictional Sample Road Act content. `data/real_act_sections.jsonl` contains 92 curated official excerpts kept in separate jurisdiction datasets, including the new `real-in` India dataset. `data/source_catalog.jsonl` contains additional catalogue-only links that are not imported into the graph until their text is reviewed:
 
 - [Road Traffic Regulation Act 1984, section 14](https://www.legislation.gov.uk/ukpga/1984/27/section/14)
 - [Road Traffic Regulation Act 1984, section 16](https://www.legislation.gov.uk/ukpga/1984/27/section/16)
@@ -88,6 +88,7 @@ The graph result is loaded from Relate when `backend=relate`. A textual change w
 - [Canadian Charter of Rights and Freedoms, sections 1, 2, 7, and 15](https://laws-lois.justice.gc.ca/eng/const/page-12.html)
 - [Acts Interpretation Act 1901, sections 15AA and 15AB](https://www.legislation.gov.au/C1901A00002/2026-03-28/2026-03-28/text/original/epub/OEBPS/document_1/document_1.html)
 - [United States Code, Title 18, sections 3, 4, and 5](https://uscode.house.gov/us/usc/t18/s3/)
+- [Constitution of India, Articles 14–37](https://www.indiacode.nic.in/bitstream/123456789/19150/1/constitution_of_india.pdf)
 
 Each imported record stores the dataset label, Act title, jurisdiction, source URL, retrieval date, section number, source text, and version label. Confirm current wording and usage terms before public submission.
 
@@ -101,9 +102,9 @@ The benchmark command is:
 python scripts\evaluate_extractor.py
 ```
 
-The current hand-labelled benchmark contains 6 examples, all marked manually verified: 6 true positives, 0 false positives, and 0 false negatives, yielding precision 1.0 and recall 1.0 for this tiny sample. This is incomplete and must not be presented as representative accuracy. Expand it to 30–50 manually reviewed examples before submission.
+The current hand-labelled benchmark contains 6 manually verified examples. The latest evaluation returned 6 true positives, 7 false positives, and 0 false negatives, yielding precision 0.46153846153846156 and recall 1.0 for this tiny sample. This is incomplete and must not be presented as representative accuracy. Expand it to 30–50 manually reviewed examples before submission.
 
-Latest evaluation run after the dataset expansion: sample size 6, TP 6, FP 2, FN 0, precision 0.75, recall 1.0. This remains a preliminary benchmark.
+This remains a preliminary benchmark.
 
 ## Demo
 
